@@ -192,6 +192,10 @@ https://yunbi.com
 
 https://www.kraken.com
 
+**India**
+
+https://duckduckgo.com/?q=Ethereum+exchange+india&t=brave&ia=web
+
 **Mexican Peso**
 
 https://bitso.com
