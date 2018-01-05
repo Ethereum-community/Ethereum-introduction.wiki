@@ -48,7 +48,7 @@ The platform part of Ethereum makes it much more useful than just a cryptocurren
 
 ## List of dapps
 
-For a list of dapps, visit [here](https://github.com/jamesray1/Ethereum-introduction/wiki/Decentralized-applications-(dapps)). 
+For a list of dapps, visit [here](https://github.com/Ethereum-community/Ethereum-introduction/wiki/Decentralised-apps-(dapps)). 
 
 
 ***
