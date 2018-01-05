@@ -255,9 +255,10 @@ However, all technology can only help mankind and the world to a certain extent.
 # Further reading
 
 * [Another introduction](https://github.com/jamesray1/Ethereum-introduction/wiki/Ethereum-introduction)
+* [MyEtherWallet knowledge base (good for issues with wallets)](https://myetherwallet.github.io/knowledge-base/)
 * [An introduction (Frontier first release, outdated)](https://ethereum.gitbooks.io/frontier-guide/content/ethereum.html)
 * [Here's another introduction, made in November 2017](https://medium.com/@Ethereum_AI/ethereum-introduction-what-exactly-is-it-why-care-how-to-invest-9a627ab04408)
-* [Ethereum room on Gitter](https://gitter.im/ethereum)
+* [Ethereum community on Gitter](https://gitter.im/ethereum)
 * [Ethereum research forum](https://ethresear.ch/)
 * [Correct by construction Casper prototype](https://ethresear.ch/t/the-correct-by-construction-casper-paper-prototype-published-at-devcon-tear-it-apart/196)
 * [Casper the Friendly Finality Gadget](https://ethresear.ch/t/latest-casper-basics-tear-it-apart/151/57)
