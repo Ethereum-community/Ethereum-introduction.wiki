@@ -79,4 +79,4 @@ Examples that have been conceptualized, but not implemented (at least as far as 
 * curation markets, which is part of what [Steemit](https://steemit.com/@jamesray/feed) does (which runs on the STEEM network), and which curators (like what I am doing with this article), social networks and Wikipedia would all benefit from. More info is [here](https://medium.com/@simondlr/introducing-curation-markets-trade-popularity-of-memes-information-with-code-70bf6fed9881);
 * [P2P Decentralised Autonomous Transportation Network](http://www.flyingcarpet.network/)
 
-More examples are e.g. here: https://medium.com/@Ethereum_AI/ethereum-introduction-what-exactly-is-it-why-care-how-to-invest-9a627ab04408.
+More examples are e.g. [here in a blog post](https://medium.com/@Ethereum_AI/ethereum-introduction-what-exactly-is-it-why-care-how-to-invest-9a627ab04408) and [here on Wikipedia](https://github.com/Ethereum-community/Ethereum-introduction/wiki/Decentralised-apps-(dapps))
