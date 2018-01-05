@@ -110,7 +110,7 @@ Based on my research below, <strong>if you're in Australia</strong> 🇦🇺 (
 <td width="311">0.25/.3% maker fee low volume, 0% taker fee BTC for USD/EUR/GBP, ETH/LTC for USD/BTC/EUR</td>
 </tr>
 <tr valign="TOP">
-<td width="314" height="10"><a href="https://www.coinjar.com.au/">Coinjar</a></td>
+<td width="314" height="10"><a href="https://www.coinjar.com.au/">Coinjar</a>, has a debit card with accounts for Ether, BTC, XRP and LTC.</td>
 <td width="311">1.00% AUD/BTC (and only AUD/BTC)</td>
 </tr>
 <tr valign="TOP">
