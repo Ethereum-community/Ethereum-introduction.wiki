@@ -66,6 +66,9 @@ Examples of<strong> local electricity trading</strong> include: <a href="https:/
 * [insurance](https://www.stateofthedapps.com/tagged/insurance/);
 * [Oaken Innovations](https://www.oakeninnovations.com): 'the intersection of blockchains and IoT', has developed a blockchain mobility system, a water meter dapp, and a toll road dapp. 
 * "fair" coins create an airdrop—a very wide free distribution of tokens to act as universal basic income. The main issue is handling Sybil attacks.
+* Crowdfunding with ICOs
+* Crowdfunding that is less prone to scams with [DAICOs](https://ethresear.ch/t/explanation-of-daicos/465)
+* Crowdfunding for [science research](https://ethresear.ch/t/using-icos-to-fund-science/920/4). Note that the concept of "an airdrop into a reputation system for academia" can be generalized to airdrops into other reputation systems.
 
 Examples that have been conceptualized, but not implemented (at least as far as the creator of this wiki is aware of) include:
 * reducing transaction costs for existing business models (<a href="https://bravenewcoin.com/news/tokenize-the-enterprise-and-melt-it-into-the-community-rinse-repeat/" target="_blank" rel="noopener">here</a> is a good read about that). However, to tokenize online centric business models, the network model should change from client-server to peer-to-peer, to avoid a conflict of interest. This is more difficult to achieve since a server is a piece of infrastructure, and transferring to a peer-to-peer model would cause it to be a sunk cost. Additionally, it may be difficult to build a replacement dapp for a successful website, because it is hard to get a network of engaged users to change to using something else (inertia). Centralized web apps  (I mean not just mobile apps but websites, and use the word to contrast with dapps) include:
